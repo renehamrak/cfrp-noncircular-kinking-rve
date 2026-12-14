@@ -27,7 +27,7 @@ Interactive 3D interfacial traction and QUADS damage viewers across all 96 basel
 
 ## Software Requirements
 
-- **Finite Element Modeling & ODB Extraction:** Abaqus/Standard 2024 (`abaqus cae`, `abaqus job`, `abaqus python`)
+- **Finite Element Modeling & ODB Extraction:** Abaqus/Standard 2025 (`abaqus cae`, `abaqus job`, `abaqus python`)
 - **Post-Processing, Regression & Economics:** Python 3.10+ with `numpy`, `scipy`, `pandas`, and `matplotlib`
 
 ---
@@ -59,7 +59,7 @@ python carbon_footprint_eu_cbam_analysis.py
 
 ## Verification Checkpoints
 
-To confirm an identical local Abaqus/Standard 2024 setup ($V_f = 68\%$, $r_f = 3.60\ \mu\text{m}$, $h_{\text{matrix}} = 0.32\ \mu\text{m}$, $\text{AR}_{\text{long}} = 5.0$), reproduce these three reference benchmarks:
+To confirm an identical local Abaqus/Standard 2025 setup ($V_f = 68\%$, $r_f = 3.60\ \mu\text{m}$, $h_{\text{matrix}} = 0.32\ \mu\text{m}$, $\text{AR}_{\text{long}} = 5.0$), reproduce these three reference benchmarks:
 
 | Checkpoint Model | $\phi_0 / \beta^*$ | Interface | Target $X_c$ | Secondary Check |
 | :--- | :---: | :--- | :---: | :--- |
