@@ -1,0 +1,35 @@
+# Abaqus solver and database outputs (exclude large binaries)
+*.odb
+*.cae
+*.jnl
+*.stt
+*.mdl
+*.prt
+*.sim
+*.com
+*.dat
+*.msg
+*.sta
+*.log
+*.lck
+*.ipm
+*.abq
+*.pac
+*.sel
+*.res
+*.fil
+*.rpy
+*.rpy.*
+*.rec
+*.exception
+abaqus.rpy*
+# Exclude generated FE input decks except shared/EpoxyMat.inp
+*.inp
+!shared/EpoxyMat.inp
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
